@@ -1,0 +1,13 @@
+body { font-family: system-ui, sans-serif; background: #f5f5f7; margin: 0; }
+main { max-width: 640px; margin: 2rem auto; padding: 0 1rem; }
+form { display: flex; flex-wrap: wrap; gap: .5rem; margin-bottom: 1rem; }
+form input { flex: 1 1 180px; padding: .5rem; }
+button { padding: .4rem .8rem; cursor: pointer; }
+.task-item { background: #fff; border: 1px solid #ddd; border-radius: 6px; padding: .75rem; margin-bottom: .5rem; }
+.task-item.completed .task-title { text-decoration: line-through; color: #777; }
+.task-title { font-weight: 600; }
+.task-description { color: #555; margin: .25rem 0; }
+.task-status { font-size: .85rem; color: #333; margin-bottom: .5rem; }
+#status-message { min-height: 1.5em; }
+#status-message.error { color: #b00020; }
+#status-message.ok { color: #1b7f3b; }
